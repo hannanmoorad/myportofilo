@@ -23,6 +23,7 @@ export const siteConfig = {
   socialProfiles: {
     whatsapp,
     email: `mailto:${email}`,
+    github: "https://github.com/hannanmoorad",
   },
 };
 
@@ -33,6 +34,7 @@ export const navItems: NavItem[] = [
 ];
 
 export const socialLinks: SocialLink[] = [
+  { name: "GitHub", url: siteConfig.socialProfiles.github },
   { name: "WhatsApp", url: siteConfig.socialProfiles.whatsapp },
   { name: "Email", url: siteConfig.socialProfiles.email },
 ];
