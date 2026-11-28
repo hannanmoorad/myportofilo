@@ -13,6 +13,11 @@ The included profile demonstrates the template. Replace it with your own details
 - [iCafe Manager](https://icafemanager.app/) — cloud OS for gaming zones and internet cafés
 - [homiely.pk](https://homiely.pk/) — home & kitchen e-commerce platform
 
+## More projects
+
+- [Orion](https://github.com/hannanmoorad/Orion-) — voice-controlled personal AI assistant for Android
+- [LinguaLearn](https://github.com/hannanmoorad/LinguaLearn) — English learning platform with games, AI tutor, and a mobile app
+
 ## Features
 
 - Responsive layouts with light and dark themes.

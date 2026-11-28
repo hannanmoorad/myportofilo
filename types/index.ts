@@ -7,7 +7,7 @@ export interface Project {
   description: string;
   technologies: string[];
   features: string[];
-  liveUrl: string;
+  liveUrl?: string;
   githubUrl?: string;
   featured?: boolean;
 }
