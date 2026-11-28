@@ -72,7 +72,7 @@ function Footer() {
     <footer className="mt-12 border-t border-border py-8">
       <Container className="flex flex-wrap items-center justify-between gap-4 text-xs text-muted-foreground">
         <div className="flex items-center gap-3">
-          <BrandLogo showTagline={false} />
+          <BrandLogo compact />
           <span className="border-l border-border pl-3">&copy; {new Date().getFullYear()} {siteConfig.name}</span>
         </div>
         <Link href="/" className="hover:text-foreground">Fast websites, honest pricing.</Link>
