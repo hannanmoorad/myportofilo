@@ -1,8 +1,10 @@
 export const skills = [
-  { category: "Frontend", tools: ["HTML", "CSS", "JavaScript", "React", "Tailwind CSS"] },
-  { category: "Backend", tools: ["Node.js", "REST APIs", "Firebase"] },
+  { category: "Frontend", tools: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Vite"] },
+  { category: "Backend", tools: ["Node.js", "Express", "Python", "FastAPI", "REST APIs", "Firebase"] },
+  { category: "Databases", tools: ["MongoDB", "PostgreSQL", "Supabase", "Upstash Redis"] },
+  { category: "Mobile & Desktop", tools: ["Capacitor", "Android", "Java"] },
   { category: "CMS & Design", tools: ["WordPress", "Figma"] },
-  { category: "Tooling", tools: ["Git", "GitHub", "SEO"] },
+  { category: "Tooling", tools: ["Git", "GitHub", "Cloudflare", "Vercel", "Docker", "SEO"] },
 ];
 
 export const services = [
@@ -37,20 +39,27 @@ export const experience = [
     role: "Founder & Web Developer",
     period: "Present",
     location: "Karachi, Pakistan",
-    description: "Independent web development practice delivering business websites, online stores, and web apps for clients including Sanayah Travels, ZZ Accessories, homiely.pk, and iCafe Manager.",
+    description: "Independent web development practice building business websites, online stores, and web apps for clients including Sanayah Travels, ZZ Accessories, homiely.pk, LinguaLearn, and Orion.",
+  },
+  {
+    company: "iCafe Manager",
+    role: "Creator & Developer",
+    period: "Present",
+    location: "Karachi, Pakistan",
+    description: "Designed and built a cloud operating system for gaming cafés and PlayStation lounges, with timed sessions, a food POS, inventory, payroll, multi-branch reporting, a Windows PC agent, and an Android TV display app.",
   },
   {
     company: "Pixorhost.com",
     role: "Owner · Web Hosting & SMM Panels",
-    period: "Earlier",
+    period: "Earlier · now closed",
     location: "Remote",
-    description: "Owned and operated a web hosting business and built a portfolio of SMM panel sites.",
+    description: "Founded and ran the web hosting business Pixorhost.com and built a portfolio of SMM panels including mooradsmmpanel.online, paksmmprovider.com, fbsmmpanels.online, digitalpanel.online, tayyabsmmprovider.store, galaxysmmpanel.store, and sohailsmmpanel.store. The business has since ended; the focus now is HM/DEV and own products.",
   },
   {
     company: "Freelance",
     role: "Web Developer",
     period: "Earlier",
     location: "Remote",
-    description: "Built and shipped client sites with responsive layouts and booking and contact flows for real businesses.",
+    description: "Built and shipped client sites with responsive layouts, booking and contact flows, and SEO-ready structure for real businesses.",
   },
 ];

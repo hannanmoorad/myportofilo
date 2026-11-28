@@ -13,10 +13,10 @@ export function AboutSection() {
       <SectionHeader label="About" title="About Me" />
       <div className="space-y-4 text-[14.5px] leading-[1.9] text-muted-foreground">
         <p>
-          I&apos;m {siteConfig.name}, a self-taught web developer based in {siteConfig.location} and the founder of HM/DEV. I learned HTML, CSS, and JavaScript by building real projects instead of following tutorials, then moved into React, Node, and backend integrations.
+          I&apos;m {siteConfig.name}, a 16-year-old self-taught web developer based in {siteConfig.location} and the founder of HM/DEV. I started with HTML, CSS, and JavaScript, then learned React, Next.js, TypeScript, Python, and backend work by shipping real projects instead of following tutorials.
         </p>
         <p>
-          I build websites for small businesses, startups, and personal brands. My recent client project,{" "}
+          I build websites, online stores, and web apps for small businesses, startups, and personal brands — and I build my own products too, like iCafe Manager for gaming zones. Recent work includes{" "}
           <a
             href={project.liveUrl}
             target="_blank"
@@ -25,10 +25,10 @@ export function AboutSection() {
           >
             {project.title}
           </a>
-          , is a licensed travel agency site built to turn visitors into inquiries.
+          , Sanayah Travels, ZZ Accessories, homiely.pk, LinguaLearn, and Orion.
         </p>
         <p>
-          I care about transparent pricing, direct communication, and support after launch. You talk to me, not a support queue.{" "}
+          I previously ran Pixorhost.com and a portfolio of SMM panels; that chapter is now closed, and my focus is HM/DEV and my own products. I care about transparent pricing, direct communication, and support after launch — you talk to me, not a support queue.{" "}
           <Link
             href="/#contact"
             className="text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
