@@ -6,6 +6,13 @@ Built with **Next.js, TypeScript, and Tailwind CSS**, with static export support
 
 The included profile demonstrates the template. Replace it with your own details before publishing.
 
+## Live projects
+
+- [Sanayah Travels](https://www.sanayahtravels.com) — travel & tourism agency website
+- [ZZ Accessories](https://zzaccessories.com/) — fashion accessories e-commerce store
+- [iCafe Manager](https://icafemanager.app/) — cloud OS for gaming zones and internet cafés
+- [homiely.pk](https://homiely.pk/) — home & kitchen e-commerce platform
+
 ## Features
 
 - Responsive layouts with light and dark themes.
