@@ -25,7 +25,7 @@ export function AboutSection() {
           >
             {project.title}
           </a>
-          , Sanayah Travels, ZZ Accessories, homiely.pk, LinguaLearn, and Orion.
+          , ZZ Accessories, homiely.pk, LinguaLearn, and Orion.
         </p>
         <p>
           I previously ran Pixorhost.com and a portfolio of SMM panels; that chapter is now closed, and my focus is HM/DEV and my own products. I care about transparent pricing, direct communication, and support after launch — you talk to me, not a support queue.{" "}
