@@ -1,0 +1,68 @@
+import type { Project } from "@/types";
+
+export const projects: Project[] = [
+  {
+    slug: "sanayah-travels",
+    logo: "/assets/projects/sanayah-travels.png",
+    title: "Sanayah Travels",
+    subtitle: "Travel & tourism agency website",
+    description: "A full business website for a licensed travel agency covering Umrah packages, international flights, visa assistance, hotel bookings, and tour packages. It replaced an outdated site with a fast, mobile-first build and a direct WhatsApp inquiry path, so visitors become leads instead of bouncing.",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    features: [
+      "Multi-page site with clear Umrah, flights, visa, hotel, and tour package pages.",
+      "Mobile-first layout tested on phone, tablet, and desktop.",
+      "Direct WhatsApp and inquiry path on every page.",
+      "SEO-ready structure with meta tags and structured data.",
+    ],
+    liveUrl: "https://www.sanayahtravels.com",
+    featured: true,
+  },
+  {
+    slug: "zz-accessories",
+    logo: "/assets/projects/zz-accessories.svg",
+    title: "ZZ Accessories",
+    subtitle: "Fashion accessories e-commerce store",
+    description: "A complete mobile-first storefront for an accessories brand, from browsing to cash-on-delivery order capture. Built with React and Vite, backed by a small Node API for accounts and orders, and deployed on Cloudflare Workers. A separate admin panel gives the owner control over products, orders, discounts, reviews, marketing, support, and analytics.",
+    technologies: ["React", "Vite", "JavaScript", "Node.js", "Cloudflare Workers"],
+    features: [
+      "Full shopping flow: searchable catalogue, product pages, wishlist, cart, checkout, accounts, and order confirmation.",
+      "Independent admin panel with 13 sections covering orders, products, discounts, reviews, marketing, support, and analytics.",
+      "Customer accounts with salted password hashing, HTTP-only sessions, order history, and order tracking.",
+      "Direct image uploads for product galleries and scheduled homepage campaign artwork.",
+    ],
+    liveUrl: "https://zzaccessories.com/",
+    featured: true,
+  },
+  {
+    slug: "icafe-manager",
+    logo: "/assets/projects/icafe-manager.svg",
+    title: "iCafe Manager",
+    subtitle: "Cloud OS for gaming zones & internet cafés",
+    description: "An all-in-one operating system for gaming cafés, internet cafés, and PlayStation lounges. It replaces paper registers and scattered apps with one live view of stations, sessions, food orders, stock, staff, and money — with role-based access across multiple branches, plus a Windows PC lock agent and an Android TV console display.",
+    technologies: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS"],
+    features: [
+      "Live station board with timed session billing and automatic PC lock at time-up.",
+      "Food and drinks POS with a kitchen queue, inventory, customer khata, and staff payroll.",
+      "Revenue, expenses, and profit reports with peak-hour and best-seller insights, across multiple branches.",
+      "Supabase Auth and row-level security enforced per role and branch, with a read-only demo workspace.",
+    ],
+    liveUrl: "https://icafemanager.app/",
+    featured: true,
+  },
+  {
+    slug: "homiely",
+    logo: "/assets/projects/homiely.svg",
+    title: "homiely.pk",
+    subtitle: "Home & kitchen e-commerce platform",
+    description: "A full-stack store for a Pakistani home and kitchen brand, built with Next.js and TypeScript. Shoppers get campaign banners, flash sales, product variants, a Pakistan-specific checkout, and visual order tracking. Behind it sits a complete admin dashboard for products, orders, store design, and revenue analytics.",
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Zustand", "Shadcn UI"],
+    features: [
+      "Storefront with hero slider, features ribbon, flash sale, collections, and multi-image product pages.",
+      "Single-page checkout with Pakistan-specific fields and a visual order tracking system.",
+      "Admin dashboard with product CRUD, order and logistics management, and a store design builder.",
+      "Analytics charts for revenue, orders, and average order value, with a responsive mobile-first UI.",
+    ],
+    liveUrl: "https://homiely.pk/",
+    featured: true,
+  },
+];
