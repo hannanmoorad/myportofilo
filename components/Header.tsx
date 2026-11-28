@@ -2,20 +2,14 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Space_Grotesk } from "next/font/google";
 import { usePathname } from "next/navigation";
 import { useSyncExternalStore } from "react";
 import { ThemeProvider as NextThemesProvider, useTheme } from "next-themes";
 import type { ThemeProviderProps } from "next-themes";
+import { BrandLogo } from "@/components/BrandLogo";
 import { Container } from "@/components/Layout";
 import { navItems, siteConfig } from "@/utils/site";
 import { cn } from "@/utils/helpers";
-
-const brandFont = Space_Grotesk({
-  subsets: ["latin"],
-  weight: "600",
-  display: "swap",
-});
 
 const emptySubscribe = () => () => {};
 
@@ -27,8 +21,8 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background bg-[url(/noise-compressed.png)] bg-size-[auto_90px] backdrop-blur-md">
       <Container className="flex min-h-14 flex-wrap items-center justify-between gap-x-2 gap-y-1 py-2 sm:py-0">
-        <Link href="/" aria-label={`${siteConfig.handle} — Home`} className={`${brandFont.className} text-[15px] font-semibold tracking-[-0.045em] transition-opacity hover:opacity-70 sm:text-[17px]`}>
-          {siteConfig.handle}
+        <Link href="/" aria-label={`${siteConfig.handle} — Home`} className="transition-opacity hover:opacity-70">
+          <BrandLogo />
         </Link>
         <nav aria-label="Main navigation" className="flex items-center">
           <NavLinks />

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Manrope, Hanken_Grotesk } from "next/font/google";
+import { BrandLogo } from "@/components/BrandLogo";
 import { Header, ThemeProvider } from "@/components/Header";
 import { Container } from "@/components/Layout";
 import Link from "next/link";
@@ -70,7 +71,10 @@ function Footer() {
   return (
     <footer className="mt-12 border-t border-border py-8">
       <Container className="flex flex-wrap items-center justify-between gap-4 text-xs text-muted-foreground">
-        <p>&copy; {new Date().getFullYear()} {siteConfig.name}</p>
+        <div className="flex items-center gap-3">
+          <BrandLogo showTagline={false} />
+          <span className="border-l border-border pl-3">&copy; {new Date().getFullYear()} {siteConfig.name}</span>
+        </div>
         <Link href="/" className="hover:text-foreground">Fast websites, honest pricing.</Link>
       </Container>
     </footer>
